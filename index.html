@@ -7,13 +7,27 @@
 *{box-sizing:border-box}html{color-scheme:dark;scroll-padding-top:18px}body{margin:0;background:#091522;color:#edf6ff;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}a:hover{color:#74ecd5}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{background:none;border:none;padding:0}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #78e8d1;outline-offset:3px}.wrap{max-width:1210px;width:92%;margin:auto}header,.row,nav,.brand,.links,.controls,.filters,.cardtop,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header,footer,.row,.cardtop{justify-content:space-between}header{min-height:84px;border-bottom:1px solid #253747}.brand{font-weight:700;letter-spacing:-.4px;font-size:19px}.mark{font:700 19px monospace;background:#73e5ce;color:#0c2433;border-radius:10px;padding:7px 9px}nav{gap:26px;font-size:14px;color:#c4d1df}.hero{position:relative;overflow:hidden;padding:54px 0 42px}.hero>div{position:relative;z-index:1;max-width:64%}.hero svg{position:absolute;width:48%;right:0;top:50%;transform:translateY(-50%)}.eyebrow,.tag,.mono{font:600 12px/1.5 ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:1.55px;color:#72e3cc}h1{font-size:clamp(43px,5.6vw,78px);line-height:1.02;letter-spacing:-.058em;margin:14px 0 19px}h1 span{color:#78e8d1}.hero p{max-width:520px;color:#b9c9d8;font-size:18px;margin:0 0 22px}.links{font-size:14px;font-weight:600;gap:22px}.links a:first-child{background:#75e3cc;border-radius:9px;color:#071724;padding:11px 17px}.links a:first-child:hover{background:#aaf6e7}.row{margin-bottom:20px}main{padding:26px 0 36px;border-top:1px solid #263648}h2{font-size:29px;letter-spacing:-1px;margin:0}input,select{border:1px solid #35485b;background:#101f30;border-radius:10px;padding:10px 13px;font-size:15px;min-width:0}input{width:300px}input::placeholder{color:#99afc4}.filters{gap:8px}.filters button{border:1px solid #314356;border-radius:50px;padding:7px 14px;font-size:14px;color:#c3d2e3}.filters button:hover{border-color:#72e3cc}.filters [aria-pressed=true]{border-color:#71ddc7;color:#97f4dd;background:#123d40}#count{font-size:14px;color:#a6bace;margin:20px 0 13px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}article{background:linear-gradient(130deg,#142639,#0f1d2c);border:1px solid #2a4054;border-radius:17px;padding:22px;display:flex;flex-direction:column;min-height:300px;overflow-wrap:anywhere}article:hover{border-color:#476478}.tag{color:var(--tone);font-size:11px;letter-spacing:1px}time{font-size:12px;color:#a4b7ca}.title{font-size:24px;letter-spacing:-.65px;line-height:1.15;margin:14px 0 8px}article p{margin:0 0 12px;color:#bed0e2;font-size:15px}.author{color:#c6d6e5;font-size:13px;margin:0 0 18px}.author b{color:var(--tone)}.actions{margin-top:auto;border-top:1px solid #2a4054;padding-top:14px;display:flex;gap:14px;align-items:baseline;justify-content:space-between;flex-wrap:wrap;font-size:14px;font-weight:600}.actions a{color:var(--tone)}.actions button:hover{color:var(--tone)}dialog{width:min(590px,93%);max-height:85dvh;border:1px solid #3b5567;background:#102234;color:#eff7ff;padding:24px;border-radius:18px}dialog::backdrop{background:#020a13c9}dialog a{color:#83ead6}dialog p{font-size:14px;color:#b4c6d8}.download{display:block;border-top:1px solid #34495c;padding:14px 0;overflow-wrap:anywhere}.download small{color:#c2d4e4;display:block}footer{border-top:1px solid #2b3c4d;padding:30px 0 40px;color:#a8b7c8;font-size:14px}footer em{letter-spacing:1px}.hide{display:none!important}.muted{color:#b4c4d5;font-size:14px}#clear{color:#78e8d1}#sources{padding:12px 0 25px}#sources a{color:#8ee9dc}
 @media(max-width:950px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero svg{width:42%}.hero>div{max-width:65%}.controls{gap:8px}.hero p{font-size:16px}}
 @media(max-width:710px){header{padding:16px 0;gap:12px}nav{gap:16px;font-size:13px}.hero{padding:32px 0}.hero>div{max-width:none}.hero svg{display:none}.grid{grid-template-columns:1fr}article{min-height:0}.controls{width:100%}input{flex:1;width:100px}select{max-width:38%}.filters button{font-size:13px;padding:6px 11px}.row{gap:11px}.links{gap:15px}.wrap{width:90%}.hero h1{font-size:clamp(39px,10.6vw,60px)}footer{justify-content:center;text-align:center}.brand{font-size:18px}}
+
+#heading .muted{display:inline-block;font-weight:500;letter-spacing:0;margin-left:10px;color:#8ee9dc}
+#clear{margin-top:16px;padding:8px 0}
+#clear[hidden]{display:none}
+#files{overflow-wrap:anywhere}
+dialog form button{width:42px;height:42px;font-size:21px}
+dialog .row{position:sticky;top:-24px;background:#102234;padding:10px 0;flex-wrap:nowrap}
+#modalName{font-size:23px}
+#tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:15px 0}
+#count{margin:0}
+#copy{color:#8ee9dc;font-size:14px;padding:6px 0}
+#copy:hover{text-decoration:underline}
+#sources{line-height:1.9}
+@media(max-width:710px){input,select{font-size:16px;padding:9px}#tools{gap:4px}#tools p{width:100%}.filters button{min-height:40px}.actions button,.actions a{padding:8px 0}.actions{padding-top:6px}#heading{font-size:26px}dialog{padding:16px}dialog .row{top:-16px}nav a{padding:6px 0}}
 </style></head>
 <body><div class="wrap">
-<header><a class="brand" href="./"><span class="mark">&gt;_</span> Hackintosh España</a><nav><a href="#guides">Guides</a><a href="#kexts">Kexts</a><a href="https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md">Credits</a><a href="https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw">YouTube ↗</a></nav></header>
+<header><a class="brand" href="./"><span class="mark">&gt;_</span> Hackintosh España</a><nav><a href="./#guides">Guides</a><a href="./#kexts">Kexts</a><a href="https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md">Credits</a><a href="https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw">YouTube ↗</a></nav></header>
 <section class="hero"><div><div class="eyebrow">Community field notes · kaoskinkae</div>
 <h1>OpenCore guides<br><span>for your hardware.</span></h1>
 <p>Find the right guide for your setup, compare release files and follow the original developers’ work.</p>
-<div class="links"><a href="#guides">Browse 20 guides ↓</a><a href="#kexts">Kext releases ↗</a></div></div>
+<div class="links"><a href="./#guides">Browse 20 guides ↓</a><a href="./#kexts">Kext releases ↗</a></div></div>
 <svg viewBox="0 0 540 400" fill="none" aria-hidden="true"><defs>
 <radialGradient id="glow"><stop stop-color="#167e80" stop-opacity=".55"/><stop offset="1" stop-color="#091522" stop-opacity="0"/></radialGradient>
 <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1" fill="#538b9b" opacity=".38"/></pattern>
@@ -22,10 +36,10 @@
 <rect width="540" height="400" fill="url(#dots)"/><ellipse cx="270" cy="200" rx="270" ry="200" fill="url(#glow)"/>
 <g transform="translate(22 0)"><use href="#traces"/><use href="#traces" transform="rotate(90 265 200)"/><use href="#traces" transform="rotate(180 265 200)"/><use href="#traces" transform="rotate(270 265 200)"/>
 <rect x="177" y="115" width="176" height="176" rx="25" fill="#081925" stroke="#7ee5d1" stroke-width="2"/><rect x="187" y="123" width="156" height="154" rx="18" fill="url(#chip)" stroke="#496a79"/><circle cx="205" cy="141" r="4" fill="#ffc48b"/><path d="M222 176l27 25-27 25m46 0h37" stroke="#8affdf" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g></svg></section>
-<main id="catalog"><div class="row"><h2 id="heading">Project library</h2><div class="controls"><input type="search" id="query" aria-label="Search projects" placeholder="Search hardware, kexts, authors…"><select id="sort" aria-label="Sort results"><option value="featured">Featured</option><option value="date">Newest first</option><option value="az">Name A–Z</option></select></div></div>
-<div class="filters" id="filters"></div><p id="count" role="status"></p><div id="grid" class="grid"></div><button id="clear" hidden>Clear filters</button>
+<main id="catalog"><div class="row"><h2 id="heading">Project library</h2><div class="controls"><input type="search" id="query" maxlength="100" aria-label="Search hardware, kexts or authors" placeholder="Search the catalog"><select id="sort" aria-label="Sort results"><option value="featured">Featured</option><option value="date">Newest first</option><option value="az">Name A–Z</option></select></div></div>
+<div class="filters" id="filters"></div><div id="tools"><p id="count" role="status"></p><button id="copy">Copy search link</button></div><div id="grid" class="grid"></div><button id="clear" hidden>Reset search and filters</button>
 <noscript><a href="https://github.com/kaoskinkae">Browse the full catalog on GitHub</a></noscript></main>
-<div id="sources" class="muted">Before changing your EFI, keep a bootable backup and check your exact hardware. <a href="https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md">ZIP checksums</a> · <a href="https://github.com/kaoskinkae/kaoskinkae/blob/main/SOURCES.md">Source and license notes</a></div>
+<div id="sources" class="muted">Before changing your EFI, keep a bootable backup and check your exact hardware. <a href="https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md">ZIP checksums</a> · <a href="https://github.com/kaoskinkae/kaoskinkae/blob/main/KEXTS.md">Upstream kext checksums</a> · <a href="https://github.com/kaoskinkae/kaoskinkae/blob/main/SOURCES.md">Source and license notes</a></div>
 <footer><a href="https://github.com/kaoskinkae">GitHub · kaoskinkae</a><em>More than a club...</em><a href="https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw">YouTube · Hackintosh España</a></footer>
 </div><dialog aria-labelledby="modalName"><div class="row"><h2 id="modalName"></h2><form method="dialog"><button aria-label="Close">✕</button></form></div><div id="files"></div></dialog>
 <script>
@@ -35,22 +49,34 @@ const tones=['#83ecda','#ffca90','#9cbfff','#c8aeff','#80d7ee','#f5b5c3'];
 const authors=[...new Set(kexts.map(k=>k[0].split('/')[0]))];
 let group=-1,external=false;
 const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function displayName(repo){
+ const [owner,name]=repo.split('/');
+ if(name==='OS-X-USB-Inject-All')return 'USBInjectAll · '+owner;
+ return name==='kext'?'USBToolBox':name
+}
 function render(){
+ const params=new URLSearchParams();
+ if(el('query').value)params.set('q',el('query').value);
+ if(group!==-1)params.set('topic',(external?authors:groups)[group]);
+ if(el('sort').value!=='featured')params.set('sort',el('sort').value);
+ const target=location.pathname+(params.size?'?'+params:'')+location.hash;
+ if(target!==location.pathname+location.search+location.hash)history.replaceState(null,'',target);
+ el('copy').textContent='Copy search link';
  const words=normalize(el('query').value.trim()).split(/\s+/);
  const data=external?kexts:projects;
- const rows=data.map((p,i)=>({p,i,g:external?authors.indexOf(p[0].split('/')[0]):p[6],date:external?p[3]:p[7],name:external?p[0].split('/')[1]:p[1]}))
- .filter(r=>(group===-1||group===r.g)&&words.every(w=>normalize(r.p.flat().join(' ')+' '+(external?authors:groups)[r.g]).includes(w)));
+ const rows=data.map((p,i)=>({p,i,g:external?authors.indexOf(p[0].split('/')[0]):p[6],date:external?p[3]:p[7],name:external?displayName(p[0]):p[1]}))
+ .filter(r=>(group===-1||group===r.g)&&words.every(w=>normalize(r.name+' '+r.p.flat(2).filter(v=>!String(v).startsWith('https://')).join(' ')+' '+(external?authors:groups)[r.g]).includes(w)));
  if(el('sort').value==='date')rows.sort((a,b)=>b.date.localeCompare(a.date));
  if(el('sort').value==='az')rows.sort((a,b)=>a.name.localeCompare(b.name));
  el('filters').innerHTML=['All',...(external?authors:groups)].map((s,i)=>'<button data-group="'+(i-1)+'" aria-pressed="'+(group===i-1)+'">'+s+'</button>').join('');
  el('count').textContent=rows.length+' of '+data.length+(external?' source projects · Stable releases checked Dec 13, 2026':' guides · Dates reflect project activity or file uploads');
- el('clear').hidden=rows.length>0;
+ el('clear').hidden=group===-1&&!el('query').value;
  el('grid').innerHTML=rows.map(({p,i,g,date,name})=>{
  const [repo,title,topic,summary,credit,focus,category,stamp,files]=p;
  const count=external?0:files.length;
  const url=external?p[2]:'https://github.com/kaoskinkae/'+repo;
- const label=external?(name==='kext'?'USBToolBox':name):name;
- return '<article style="--tone:'+tones[g%6]+'"><div class="cardtop"><span class="tag">'+(external?title:topic)+'</span><time datetime="'+date+'">'+date+'</time></div><h3 class="title"><a href="'+url+'">'+label+'</a></h3><p>'+(external?[...new Set(p[4])].join(' · '):summary)+'</p><div class="author"><b>'+(external?'Publisher':'Credits')+'</b> · '+(external?authors[g]:credit)+'</div><div class="actions"><a href="'+url+'">'+(external?'Official release':'Read guide')+' ↗</a>'+(count?'<button data-release="'+i+'" aria-label="View releases for '+title+'">'+count+(count===1?' release':' releases')+' ↓</button>':'')+'</div></article>'
+ const label=name;
+ return '<article style="--tone:'+tones[g%6]+'"><div class="cardtop"><span class="tag">'+(external?title:topic)+'</span><time datetime="'+date+'">'+date+'</time></div><h3 class="title"><a href="'+url+'">'+label+'</a></h3><p>'+(external?[...new Set(p[4])].join(' · '):summary)+'</p><div class="author"><b>'+(external?'Publisher':'Credits')+'</b> · '+(external?authors[g]:credit)+'</div><div class="actions"><a href="'+url+'">'+(external?'Official release':'Read guide')+' ↗</a>'+(external?'<a href="https://github.com/kaoskinkae/kaoskinkae/blob/main/KEXTS.md#'+repo.toLowerCase().replace('/','').replaceAll('.','')+'--'+title.toLowerCase().replaceAll('.','')+'">SHA-256 ↗</a>':count?'<button data-release="'+i+'" aria-label="View releases for '+title+'">'+count+(count===1?' release':' releases')+' ↓</button>':'')+'</div></article>'
  }).join('');
 }
 el('grid').onclick=e=>{
@@ -63,13 +89,21 @@ el('grid').onclick=e=>{
 el('filters').onclick=e=>{if(!e.target.hasAttribute('data-group'))return;group=Number(e.target.dataset.group);render();el('filters').children[group+1].focus({preventScroll:true})};
 el('sort').onchange=render;el('query').oninput=render;
 el('clear').onclick=()=>{group=-1;el('query').value='';render();el('query').focus()};
+el('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(location.href);el('copy').textContent='Link copied ✓'}
+ catch{el('copy').textContent='Copy the address from your browser'}
+};
 function mode(){
- external=location.hash==='#kexts';group=-1;el('query').value='';el('sort').value='featured';
+ external=location.hash==='#kexts';
+ const params=new URLSearchParams(location.search);
+ group=(external?authors:groups).indexOf(params.get('topic'));
+ el('query').value=(params.get('q')||'').slice(0,100);
+ el('sort').value=['az','date'].includes(params.get('sort'))?params.get('sort'):'featured';
  el('heading').textContent=external?'Kext releases':'Project library';
- el('heading').innerHTML+=external?' <a class="muted" href="#guides">← Guides</a>':' <a class="muted" href="#kexts">Kexts →</a>';
- render();if(location.hash)el('catalog').scrollIntoView()
+ el('heading').innerHTML+=external?' <a class="muted" href="./#guides">← Guides</a>':' <a class="muted" href="./#kexts">Kexts →</a>';
+ render();if(location.hash||location.search)el('catalog').scrollIntoView()
 }
 window.onhashchange=mode;
-document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash&&a.hash===location.hash&&a.pathname===location.pathname)mode()});
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.origin===location.origin&&a.hash&&a.hash===location.hash&&a.pathname===location.pathname){e.preventDefault();history.replaceState(null,'',a.pathname+a.hash);mode()}});
 mode();
 </script></body></html>
