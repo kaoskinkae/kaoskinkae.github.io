@@ -1,6 +1,6 @@
-# Hackintosh España
+# kaoskinkae · OpenCore field guides
 
-[Explore Hackintosh España](https://kaoskinkae.github.io/) · [Kext catalog](https://kaoskinkae.github.io/#kexts) · [Package versions and SHA-256](https://github.com/kaoskinkae/kaoskinkae/blob/main/KEXTS.md)
+[Browse the guide catalog](https://kaoskinkae.github.io/) · [Kext catalog](https://kaoskinkae.github.io/#kexts) · [Package versions and SHA-256](https://github.com/kaoskinkae/kaoskinkae/blob/main/KEXTS.md)
 
 Search the community collection by hardware, author or topic. The guide catalog links to the original repository and its published files. The kext catalog links to the developers’ own releases.
 
