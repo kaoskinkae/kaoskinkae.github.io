@@ -24,9 +24,39 @@ dialog .row{position:sticky;top:-24px;background:#102234;padding:10px 0;flex-wra
 
 .stats{margin-top:20px;font-size:13px;color:#a6bad0}.stats strong{color:#d9e8f4}.feature{padding-bottom:22px}.feature a{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;border:1px solid #2c5261;background:#102935;padding:14px 18px;font-size:15px;border-radius:12px;font-weight:600}.feature span,.community a{color:#80e7d3}.community{padding:32px 0;border-top:1px solid #314356}.community .grid,.films{margin-top:21px}.community .author{font-size:14px}.community article{min-height:320px}.films{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.films a{background:#122335;color:#e3ecf4;padding:16px;border-radius:10px}.films a:before{content:'▶';margin-right:12px;color:#80e7d3}.community a:hover{text-decoration:underline}nav{gap:16px}
 @media(max-width:900px){.films{grid-template-columns:1fr}nav{gap:10px 15px}header{padding:15px 0}.community article{min-height:auto}}
+
+#menuToggle{display:none}
+@media(max-width:900px){
+ header{padding:10px 0;min-height:66px;gap:8px}
+ #menuToggle{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 12px;border:1px solid #335164;border-radius:10px;color:#90f4df;font-size:15px;font-weight:600}
+ #menuToggle:after{content:'';width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+ #menuToggle[aria-expanded=true]:after{transform:translateY(2px) rotate(225deg)}
+ #menuToggle[aria-expanded=false]+nav{display:none}
+ header nav{width:100%;display:grid;grid-template-columns:repeat(2,1fr);gap:4px 8px;padding:6px 0;font-size:16px}
+ header nav a{padding:11px 14px;min-height:46px;background:#122335;border-radius:8px}
+ .filters button,.actions a,.actions button,.links a,#copy,#clear,dialog form button{min-height:44px}
+ .actions a,.links a{display:inline-flex;align-items:center}
+ dialog form button{width:44px}
+ #modalName,#status,article,dialog{overflow-wrap:anywhere}
+ .actions{gap:4px 14px;align-items:center}
+}
+@media(max-width:480px){
+ .hero{padding:26px 0}
+ .hero h1{font-size:10.4vw;line-height:1.08;letter-spacing:-.05em}
+ .controls input,.controls select{flex:1 0 100%;width:100%;max-width:100%;min-height:46px;padding:10px 12px}
+ .links{gap:8px 14px}
+ .stats{margin-top:14px;line-height:1.65}
+ .feature a{padding:14px}
+}
+@media(max-width:360px){
+ .brand{font-size:16px;gap:7px}
+ #menuToggle{padding:0 9px;font-size:14px}
+ .links{font-size:13px;gap:8px}
+ .links a:first-child{padding:10px}
+}
 </style></head>
 <body><div class="wrap">
-<header><a class="brand" href="./"><span class="mark">&gt;_</span> Hackintosh España</a><nav><a href="#creators">Creators</a><a href="#videos">Videos</a><a href="./verify.html">Verify ZIP</a><a href="./#guides">Guides</a><a href="./#kexts">Kexts</a><a href="https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md">Credits</a><a href="https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw">YouTube ↗</a></nav></header>
+<header><a class="brand" href="./"><span class="mark">&gt;_</span> Hackintosh España</a><button type="button" id="menuToggle" aria-expanded="false" aria-controls="primaryNav">Menu</button><nav id="primaryNav" aria-label="Main"><a href="#creators">Creators</a><a href="#videos">Videos</a><a href="./verify.html">Verify ZIP</a><a href="./#guides">Guides</a><a href="./#kexts">Kexts</a><a href="https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md">Credits</a><a href="https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw">YouTube ↗</a></nav></header>
 <section class="hero"><div><div class="eyebrow">Community field notes · kaoskinkae</div>
 <h1>OpenCore guides<br><span>for your hardware.</span></h1>
 <p>Find the right guide for your setup, compare release files and follow the original developers’ work.</p>
@@ -132,6 +162,17 @@ function mode(){
  el('heading').innerHTML+=external?' <a class="muted" href="./#guides">← Guides</a>':' <a class="muted" href="./#kexts">Kexts →</a>';
  render();if(['#videos','#creators'].includes(location.hash))el(location.hash.slice(1)).scrollIntoView();else if(location.hash||location.search)el('catalog').scrollIntoView()
 }
+
+const menuToggle=document.getElementById('menuToggle');
+const primaryNav=document.getElementById('primaryNav');
+function setMenu(open){menuToggle.setAttribute('aria-expanded',String(open))}
+menuToggle.onclick=()=>setMenu(menuToggle.getAttribute('aria-expanded')!=='true');
+primaryNav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&menuToggle.getAttribute('aria-expanded')==='true'){
+  setMenu(false);menuToggle.focus()
+ }
+});
 window.onhashchange=mode;
 document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.origin===location.origin&&a.hash&&a.hash===location.hash&&a.pathname===location.pathname){e.preventDefault();history.replaceState(null,'',a.pathname+a.hash);mode()}});
 mode();
